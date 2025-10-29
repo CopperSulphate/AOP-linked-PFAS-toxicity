@@ -1,0 +1,5 @@
+{
+  "name": "AOP-linked PFAS Toxicity Prediction",
+  "description": "An elegant, Apple-inspired web application for predicting PFAS toxicity through Adverse Outcome Pathways (AOP) using pre-trained machine learning models.",
+  "requestFramePermissions": []
+}
